@@ -1,3 +1,5 @@
+## Supported Integrations
+
 * [AppVeyor CI](#AppVeyor)
 * [Jenkins](#Jenkins)
 * ~~Travis-CI~~ (coming soon)
@@ -5,6 +7,6 @@
 
 
 
-## AppVeyor
+### AppVeyor
 
-## Jenkins
+### Jenkins
