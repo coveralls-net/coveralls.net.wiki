@@ -5,8 +5,35 @@
 * ~~Travis-CI~~ (coming soon)
 * ~~Bamboo~~ (coming soon)
 
-
-
 ### AppVeyor
+
+1. Add the following [**NuGet**](http://www.nuget.org/) dependencies to your project `nunit-runner`, `opencover`, `coveralls.net`.
+2. Write your unit tests
+3. Register at https://coveralls.io/ and point to your GitHub project
+4. Coveralls will the tell you your secret token like `repo_token: PlKcHlYUjBpsvFEzSnScYzMDseJi9ASNx`
+5. Do not publish this token, instead encrypt it using https://ci.appveyor.com/tools/encrypt
+6. Add an `appveyor.yml` to the root of your project. Example configuration:
+
+```
+version: 1.0.{build}
+
+install:
+    - nuget restore
+    
+build:
+  project: YOURPROJECT.sln
+  verbosity: detailed
+
+environment:
+    COVERALLS_REPO_TOKEN:  
+       secure: ybaVTwokoDe5aIFj3RF2Aea5999hmNS7zaLNnSSy0tJkaC+3SJ3MpBbeTVZqF3q+
+ 
+after_test: 
+    - packages\OpenCover.4.5.3522\OpenCover.Console.exe -register:user -filter:"+[*]*" -target:"packages\NUnit.Runners.2.6.4\tools\nunit-console.exe" -targetargs:"/noshadow /domain:single  YOURPROJECT.Tests\bin\debug\YOURPROJECT.Tests.dll" -output:coverage.xml
+        
+    - packages\coveralls.io.1.1.86\tools\coveralls.net.exe --opencover coverage.xml
+```
+ 
+For a more elaborate example look at this project's configuration file [appveyor.yml][https://github.com/jdeering/coveralls.net/blob/master/appveyor.yml)
 
 ### Jenkins
