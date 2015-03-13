@@ -1,0 +1,6 @@
+* [Home](https://github.com/coveralls-net/coveralls.net/wiki)
+* [CI Integrations](https://github.com/coveralls-net/coveralls.net/wiki/CI-Integrations)
+  * [AppVeyor](https://github.com/coveralls-net/coveralls.net/wiki/CI-Integrations#appveyor)
+  * [Jenkins](https://github.com/coveralls-net/coveralls.net/wiki/CI-Integrations#jenkins)
+  * ~~TravisCI~~ (in progress)
+  * ~~Bamboo~~ (in progress)
