@@ -1,7 +1,7 @@
 ## Supported Integrations
 
-* [AppVeyor CI](#AppVeyor)
-* [Jenkins](#Jenkins)
+* [AppVeyor CI](#appveyor)
+* Jenkins](#jenkins)
 * ~~Travis-CI~~ (coming soon)
 * ~~Bamboo~~ (coming soon)
 
