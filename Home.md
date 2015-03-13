@@ -16,7 +16,7 @@ This wiki is the main source of documentation for developers working with (or co
   <tbody>
     <tr>
       <td style="text-align:center;">
-        <a href=''><img src='https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/64/wrench.png' /></a>
+        <a href='https://github.com/coveralls-net/coveralls.net/wiki/CI-Integrations'><img src='https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/64/wrench.png' /></a>
       </td>
       <td style="text-align:center;">
         <a href=''><img src='https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/64/file-text.png' /></a></td>
