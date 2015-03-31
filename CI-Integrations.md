@@ -7,7 +7,7 @@
 
 ### AppVeyor
 
-1. Add the following [**NuGet**](http://www.nuget.org/) dependencies to your project `nunit-runner`, `opencover`, `coveralls.net`.
+1. Add the following [**NuGet**](http://www.nuget.org/) dependencies to your project `nunit-runner` (if you using NUnit), `opencover`, `coveralls.net`.
 2. Write your unit tests
 3. Register at https://coveralls.io/ and point to your GitHub project
 4. Coveralls will the tell you your secret token like `repo_token: PlKcHlYUjBpsvFEzSnScYzMDseJi9ASNx`
@@ -29,7 +29,11 @@ environment:
        secure: ybaVTwokoDe5aIFj3RF2Aea5999hmNS7zaLNnSSy0tJkaC+3SJ3MpBbeTVZqF3q+
  
 after_test: 
+# generate report for NUnit testing framework:
     - packages\OpenCover.4.5.3522\OpenCover.Console.exe -register:user -filter:"+[*]*" -target:"packages\NUnit.Runners.2.6.4\tools\nunit-console.exe" -targetargs:"/noshadow /domain:single  YOURPROJECT.Tests\bin\debug\YOURPROJECT.Tests.dll" -output:coverage.xml
+
+# generate report for MSTest testing framework:
+#    - packages\OpenCover.4.5.3522\OpenCover.Console.exe -register:user -filter:"+[*]*" -target:"C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\IDE\MSTest.exe" -targetargs:"/testcontainer:YOURPROJECT.Tests/bin/debug/YOURPROJECT.Tests.dll" -output:coverage.xml
         
     - packages\coveralls.io.1.1.86\tools\coveralls.net.exe --opencover coverage.xml
 ```
