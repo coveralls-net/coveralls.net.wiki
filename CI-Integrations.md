@@ -14,7 +14,7 @@
 5. Do not publish this token, instead encrypt it using https://ci.appveyor.com/tools/encrypt
 6. Add an `appveyor.yml` to the root of your project. Example configuration:
 
-```
+```yaml
 version: 1.0.{build}
 
 install:
