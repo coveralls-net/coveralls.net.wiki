@@ -38,6 +38,6 @@ after_test:
     - packages\coveralls.io.1.1.86\tools\coveralls.net.exe --opencover coverage.xml
 ```
  
-For a more elaborate example look at this project's configuration file [appveyor.yml][https://github.com/jdeering/coveralls.net/blob/master/appveyor.yml)
+For a more elaborate example look at this project's configuration file [appveyor.yml](https://github.com/jdeering/coveralls.net/blob/master/appveyor.yml)
 
 ### Jenkins
