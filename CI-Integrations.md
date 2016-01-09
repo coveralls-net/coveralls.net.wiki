@@ -8,6 +8,18 @@
 ### AppVeyor
 
 1. Add the following [**NuGet**](http://www.nuget.org/) dependencies to your project `nunit-runner` (if you using NUnit), `opencover`, `coveralls.net`.
+  Sample `packages.config`:
+    ```xml
+    <packages>
+      <!-- opencover and coveralls.net (just get latest versions) -->
+      <package id="coveralls.io" version="1.3.4" />
+      <package id="OpenCover" version="4.6.166" />
+
+      <!-- for NUnit-lovers -->
+      <package id="NUnit" version="2.6.2" targetFramework="net45" />
+      <package id="NUnit.Runners" version="2.6.3" />
+    </packages>
+    ```
 2. Write your unit tests
 3. Register at https://coveralls.io/ and point to your GitHub project
 4. Coveralls will the tell you your secret token like `repo_token: PlKcHlYUjBpsvFEzSnScYzMDseJi9ASNx`
